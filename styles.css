@@ -1,0 +1,280 @@
+/* =========================================================
+   CUSTOM LIGHT THEME (Soft Pastel Teal)
+   Author: Santhosh (Santhu)
+   ========================================================= */
+
+/* --- COLOR PALETTE (SOFT LIGHT TONES) --- */
+:root {
+    --color-teal-main: #A7E6E0;        /* Very Light Teal */
+    --color-teal-dark: #81D4C8;        /* Soft Muted Teal */
+    --color-light-bg: #FAFEFE;         /* Nearly White Background */
+    --color-card-bg: #FFFFFF;          /* White Card */
+    --color-box-primary: #E8FAF7;      /* Very Pale Mint */
+    --color-box-success: #F0FFF5;      /* Soft Green Tint */
+    --color-rate-display: #F7FBFB;     /* Subtle Gray-Teal Mix */
+    --color-text-teal: #2B7A78;        /* Gentle Teal Text */
+    --color-text-success: #3FA47B;     /* Soft Green Text */
+    --color-amber: #FFE082;            /* Light Amber (Soft Yellow) */
+    --color-red: #F8B4B4;              /* Soft Red/Pink for Delete */
+}
+
+/* --- GENERAL STYLES --- */
+body { 
+    font-family: 'Poppins', sans-serif; 
+    margin: 0; 
+    background-color: var(--color-light-bg); 
+    color: #333;
+}
+
+.container { 
+    max-width: 1200px !important; 
+}
+
+/* --- BOXES & CARDS --- */
+.box { 
+    padding: 20px; 
+    border-radius: 12px; 
+    margin-top: 15px; 
+    background-color: var(--color-card-bg);
+    border: 1px solid #E0F7FA;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.box:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.05);
+}
+
+.card {
+    background-color: var(--color-card-bg);
+    border: 1px solid #E0F7FA;
+    border-radius: 15px;
+}
+
+.custom-card-bg {
+    background-color: var(--color-card-bg);
+}
+
+.custom-box-primary-bg {
+    background-color: var(--color-box-primary); 
+    border-color: var(--color-teal-main) !important;
+}
+
+.custom-box-success-bg {
+    background-color: var(--color-box-success); 
+    border-color: var(--color-text-success) !important;
+}
+
+/* --- NAVBAR --- */
+.custom-navbar-bg {
+    background-color: var(--color-teal-main) !important; 
+    color: var(--color-text-teal);
+}
+.custom-offcanvas-header {
+    background-color: var(--color-teal-dark) !important;
+}
+.custom-text-teal {
+    color: var(--color-text-teal) !important;
+}
+.custom-text-success {
+    color: var(--color-text-success) !important;
+}
+
+/* --- INPUTS & RATE DISPLAY --- */
+.custom-input:focus {
+    border-color: var(--color-teal-dark);
+    box-shadow: 0 0 0 0.25rem rgba(167, 230, 224, 0.4);
+}
+.custom-rate-display { 
+    background-color: var(--color-rate-display) !important;
+    color: var(--color-text-teal) !important; 
+    border: 1px solid #ddd;
+}
+
+/* =========================================================
+   BUTTON STYLES (Soft & Pastel)
+   ========================================================= */
+
+/* Base Teal Button */
+.custom-btn-teal {
+    background: linear-gradient(135deg, #B2EBE0, #9DE2D4);
+    border: 1px solid #8FD6C7;
+    color: #2B7A78;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.05);
+}
+.custom-btn-teal:hover {
+    background: linear-gradient(135deg, #9DE2D4, #B2EBE0);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Amber Button (Reset) */
+.custom-btn-amber {
+    background-color: var(--color-amber);
+    border: 1px solid #FFD54F;
+    color: #6D4C41;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+.custom-btn-amber:hover {
+    background-color: #FFE599;
+    transform: translateY(-1px);
+}
+
+/* Primary (Load) */
+.custom-btn-primary {
+    background-color: #BBDEFB;
+    border: 1px solid #90CAF9;
+    color: #0D47A1;
+}
+.custom-btn-primary:hover {
+    background-color: #A6D5FA;
+    transform: translateY(-1px);
+}
+
+/* Red (Delete) */
+.custom-btn-red {
+    background-color: var(--color-red);
+    border: 1px solid #F28B82;
+    color: #6B2A2A;
+}
+.custom-btn-red:hover {
+    background-color: #F7C6C6;
+    transform: translateY(-1px);
+}
+
+/* Info (Report) */
+.custom-btn-info {
+    background-color: #B2EBF2;
+    border: 1px solid #80DEEA;
+    color: #006064;
+}
+.custom-btn-info:hover {
+    background-color: #A0E3E9;
+    transform: translateY(-1px);
+}
+
+/* Light Gray (Export) */
+.custom-btn-dark {
+    background-color: #E0E0E0;
+    border: 1px solid #CFCFCF;
+    color: #333;
+}
+.custom-btn-dark:hover {
+    background-color: #D6D6D6;
+    transform: translateY(-1px);
+}
+
+/* Outline Buttons (Query/Offcanvas) */
+.custom-query-btn, .custom-list-btn {
+    border-width: 2px !important;
+    border-color: var(--color-teal-main);
+    color: var(--color-text-teal);
+    font-weight: 600 !important;
+    background-color: white;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 4px rgba(194, 174, 174, 0.05);
+}
+.custom-query-btn:hover {
+    background-color: var(--color-teal-main) !important;
+    color: white !important;
+    transform: scale(1.02);
+}
+
+/* =========================================================
+   ANIMATIONS
+   ========================================================= */
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-3px); }
+}
+
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(167, 230, 224, 0.5); }
+    70% { box-shadow: 0 0 0 8px rgba(167, 230, 224, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(167, 230, 224, 0); }
+}
+
+.animate-hover-bounce:hover {
+    animation: bounce 0.5s ease-in-out infinite;
+}
+.animate-hover-pulse:hover {
+    animation: pulse 1s infinite;
+}
+
+/* =========================================================
+   RESULTS AREA & TABLES
+   ========================================================= */
+.results { 
+    margin-top: 30px; 
+    border-top: 2px solid #ddd; 
+    padding-top: 15px; 
+}
+
+.custom-output-div {
+    background-color: var(--color-card-bg); 
+    border: 1px solid var(--color-box-primary);
+    min-height: 100px;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.report-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.report-table th, .report-table td {
+    border: 1px solid #eeeeee; 
+    padding: 12px 15px;
+    text-align: left;
+    font-size: 0.95rem;
+}
+
+.report-table th {
+    background-color: #C8E6C9; 
+    color: #2E7D32;
+    font-weight: 600;
+}
+
+.report-table tr:nth-child(even) {
+    background-color: #F9FEFD;
+}
+.report-table tr:hover {
+    background-color: #E0F2F1;
+    cursor: pointer;
+}
+
+.summary-box {
+    background-color: var(--color-box-primary); 
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+    font-weight: 600;
+    border-left: 5px solid var(--color-teal-dark); 
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* =========================================================
+   MODALS
+   ========================================================= */
+.custom-modal-header {
+    background-color: #E0F7FA;
+    border-bottom: 1px solid #ddd !important;
+}
+
+.modal-content-custom {
+    background-color: var(--color-card-bg); 
+    box-shadow: 0 8px 25px rgba(166, 212, 219, 0.15);
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.modal-content-custom h3 {
+    color: var(--color-text-teal);
+    border-bottom: 2px solid var(--color-teal-main);
+    padding-bottom: 10px;
+}
